@@ -1,0 +1,1 @@
+Trainer payload for VODKA. Files in this folder are copied into the game folder.
